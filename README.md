@@ -1,0 +1,2 @@
+# ZeroDjangoSite
+ZeroDjangoSite - учебный проект
